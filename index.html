@@ -110,6 +110,15 @@ h1 i {
     inset: 0;
 }
 
+.hero .photo {
+    aspect-ratio: 3/2;
+    background: transparent;
+}
+
+.hero .photo img {
+    object-fit: contain;
+}
+
 .placeholder {
     font-size: clamp(90px, 17vw, 220px);
     line-height: 1;
@@ -291,6 +300,12 @@ footer {
         max-height: 520px;
     }
 
+    .hero .photo {
+        width: 100%;
+        aspect-ratio: 3/2;
+        max-height: none;
+    }
+
     .intro {
         padding: 45px 0;
         gap: 15px;
@@ -371,12 +386,9 @@ footer {
     </div>
 
     <div class="photo">
-        <span class="placeholder" aria-hidden="true">VLW</span>
-
         <img
-            src="Victor1.jpg"
-            alt="Portrait of Victor Lee Walker"
-            onerror="this.style.display='none'"
+            src="about-portrait.png"
+            alt="Stylized portrait of Victor Lee Walker against a literary textured background"
         >
     </div>
 
